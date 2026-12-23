@@ -2,8 +2,10 @@ name: news
 
 on:
   schedule:
-    # Every 30 minutes, offset from :00 and :30, which are GitHub's busiest (most delayed) slots.
-    - cron: "7,37 * * * *"
+    # Hourly at :07 (UTC). GitHub drops many scheduled runs, so the Cloudflare Worker in
+    # worker/pulse-trigger.js starts this workflow at the same minute; this line is the backup.
+    # The page reads this line to show when the next update is due, so keep the two in step.
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       test_alert:
@@ -34,7 +36,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -74,5 +76,18 @@ jobs:
         with:
           path: site
 
+      # deploy-pages sometimes looks for the "github-pages" artifact before GitHub has
+      # registered the upload a few seconds earlier, and fails with
+      # 'No artifacts named "github-pages" were found'. Nothing is deployed when that
+      # happens, so waiting and trying once more is safe.
       - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before retrying deploy
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
