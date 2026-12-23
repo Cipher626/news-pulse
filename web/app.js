@@ -2,6 +2,12 @@
 
 const FEED_URL = "feed.json";
 const AUTO_REFRESH_MS = 5 * 60 * 1000;
+// Address of your Cloudflare Worker (worker/pulse-trigger.js), for example
+// "https://pulse-trigger.yourname.workers.dev". With it, the refresh button starts a real update.
+// Left empty, the button only reloads the last published feed, as before.
+const REFRESH_URL = "https://pulse-trigger.patelvyom626.workers.dev";
+const BUILD_POLL_MS = 15 * 1000;     // how often to look for the new feed after starting an update
+const BUILD_WAIT_MS = 5 * 60 * 1000; // stop looking after this long
 const SEEN_TTL_MS = 48 * 60 * 60 * 1000;
 const SEEN_AFTER_MS = 1200; // a story counts as seen after it has been on screen this long
 const OTHER = "_other"; // pseudo-topic: stories the labeller could not place
@@ -37,6 +43,7 @@ const els = {
 
 let feed = null;
 let loading = false;
+let building = false; // true while waiting for an update that the refresh button started
 let lastLoadedAt = 0;
 let tabs = [];
 let activeTab = store.get("pulse.tab") || "foryou";
@@ -453,11 +460,22 @@ els.sheet.addEventListener("click", (event) => {
 
 /* ---------- Loading ---------- */
 
-async function load(manual = false) {
-  if (loading) return;
+// When the pipeline last touched the feed. A normal run sets generated_at; a run that could not
+// reach enough sources keeps the old stories and sets checked_at instead.
+const feedStamp = (f) => f?.checked_at || f?.generated_at || null;
+
+function setButtonBusy(busy) {
+  els.refresh.classList.toggle("is-loading", busy);
+  els.refresh.disabled = busy;
+}
+
+// manual: you tapped refresh, so re-take the seen snapshot. quiet: keep the current notice.
+// Returns true if the feed loaded.
+async function load(manual = false, quiet = false) {
+  if (loading) return false;
+  if (building) quiet = true; // don't clear the "update started" notice from a background reload
   loading = true;
-  els.refresh.classList.add("is-loading");
-  els.refresh.disabled = true;
+  setButtonBusy(true);
   const before = feed?.generated_at;
   try {
     const response = await fetch(`${FEED_URL}?t=${Date.now()}`, { cache: "no-store" });
@@ -467,26 +485,75 @@ async function load(manual = false) {
     lastLoadedAt = Date.now();
     if (firstLoad) loadPreferences();
     if (manual) refreshSnapshot();
-    showNotice("");
+    if (!quiet) showNotice("");
     renderAll();
-    if (manual && before && before === feed.generated_at && !feed.stale) {
-      // The button reloads the page's data; it cannot run the pipeline. Say when the next build is due.
+    if (manual && !quiet && before && before === feed.generated_at && !feed.stale) {
+      // Only reached without a Worker: the button reloads the page's data but cannot run the pipeline.
       showNotice(`No new build since ${clock(feed.generated_at)}. The next run is around ${clock(nextRunMs())}.`, 6000);
     }
+    return true;
   } catch (error) {
     showNotice(
       feed
         ? "Couldn't reach the feed. Showing the last copy loaded on this device."
         : "Couldn't load the feed. Check your connection, then tap refresh.",
     );
+    return false;
   } finally {
     loading = false;
-    els.refresh.classList.remove("is-loading");
-    els.refresh.disabled = false;
+    if (!building) setButtonBusy(false);
   }
 }
 
-els.refresh.addEventListener("click", () => load(true));
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// Ask the Worker to start the pipeline, then check the feed until the new build is live.
+// The run itself takes about 30 seconds; GitHub's queue and the Pages publish add a minute or so.
+async function requestBuild() {
+  if (building || loading) return;
+  building = true;
+  setButtonBusy(true);
+  const before = feedStamp(feed);
+  try {
+    // A plain-text POST is a "simple" cross-origin request, so the browser sends no preflight.
+    const response = await fetch(REFRESH_URL, { method: "POST", body: "refresh" });
+    const answer = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(answer.error || `HTTP ${response.status}`);
+
+    if (answer.status === "recent") {
+      // An update ran a few minutes ago: load it rather than starting another.
+      await load(true, true);
+      showNotice(`It last updated ${timeAgo(answer.last_run_at)}. Showing the latest stories.`, 6000);
+      return;
+    }
+
+    const waiting = answer.status === "running"
+      ? "An update is already running. New stories should arrive in about a minute."
+      : "Update started. New stories usually arrive in 1 to 2 minutes.";
+    showNotice(waiting);
+    const deadline = Date.now() + BUILD_WAIT_MS;
+    while (Date.now() < deadline) {
+      await sleep(BUILD_POLL_MS);
+      if (document.visibilityState !== "visible") continue;
+      await load(true, true);
+      if (feedStamp(feed) && feedStamp(feed) !== before) {
+        showNotice(feed.stale ? "Updated, but most sources were unreachable, so the stories are unchanged." : "Updated just now.", 5000);
+        return;
+      }
+    }
+    showNotice("The update is taking longer than usual. It will show here once it is published.", 8000);
+  } catch (error) {
+    // The Worker is down or refused: fall back to reloading the last published feed.
+    building = false;
+    await load(true, true);
+    if (feed) showNotice(`Couldn't start an update, so this is the last published feed. The next run is around ${clock(nextRunMs())}.`, 8000);
+  } finally {
+    building = false;
+    setButtonBusy(false);
+  }
+}
+
+els.refresh.addEventListener("click", () => (REFRESH_URL ? requestBuild() : load(true)));
 
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible" && Date.now() - lastLoadedAt > 60 * 1000) {
