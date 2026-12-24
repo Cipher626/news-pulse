@@ -1,6 +1,6 @@
 {
  "alert_day": {
-  "count": 2,
+  "count": 4,
   "date": "2026-12-25"
  },
  "alerted": [
@@ -996,217 +996,302 @@
     "peopl",
     "21"
    ]
+  },
+  {
+   "at": "2026-12-24T19:55:04Z",
+   "title": "Russia-Ukraine war: Elon Musk's SpaceX admits to throttling Starlink, explains why its systems restricted drone speed",
+   "tokens": [
+    "spacex",
+    "ukrain",
+    "starlink",
+    "dron",
+    "musk",
+    "restriction",
+    "restrict",
+    "spe",
+    "confirm",
+    "warfar",
+    "satellit",
+    "congressional",
+    "fac",
+    "inquiry",
+    "prevent",
+    "deliberately",
+    "slow",
+    "misus",
+    "system",
+    "war",
+    "admit",
+    "explain",
+    "throttl",
+    "elon",
+    "russia",
+    "starshield",
+    "limit",
+    "tied",
+    "use",
+    "speed",
+    "breach",
+    "slowdown",
+    "contract",
+    "kyiv"
+   ]
+  },
+  {
+   "at": "2026-12-24T19:55:04Z",
+   "title": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage",
+   "tokens": [
+    "bus",
+    "shot",
+    "dead",
+    "singapor",
+    "polic",
+    "driver",
+    "injur",
+    "21",
+    "hour",
+    "rampag",
+    "chas",
+    "highway",
+    "dramatic",
+    "expressway",
+    "national",
+    "gunfir",
+    "standof"
+   ]
   }
  ],
  "health": {
   "https://analyticsindiamag.com/feed/": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://divyabhaskar.co.in/rss-v1--category-969.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://economictimes.indiatimes.com/rssfeedstopstories.cms": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://feeds.arstechnica.com/arstechnica/index": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://feeds.bbci.co.uk/hindi/rss.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://feeds.bbci.co.uk/news/world/rss.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://feeds.feedburner.com/ndtvnews-latest": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://hackaday.com/blog/feed/": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://inc42.com/feed/": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://news.abplive.com/news/india/feed": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=%22artificial+intelligence%22+OR+OpenAI+OR+Nvidia+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=Gujarat+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=ISRO+OR+Chandrayaan+OR+Gaganyaan+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=robotics+OR+semiconductor+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:abplive.com+when:1d&hl=hi&gl=IN&ceid=IN:hi": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:divyabhaskar.co.in+when:1d&hl=gu&gl=IN&ceid=IN:gu": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:economictimes.indiatimes.com/tech+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:indianexpress.com+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:indianexpress.com/article/education+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:indiatvnews.com+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:moneycontrol.com+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss/search?q=site:news18.com+when:1d&hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi": {
-   "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "fails": 1,
+   "last_ok": "2026-12-24T19:07:38Z",
+   "since": "2026-12-24T19:55:04Z"
   },
   "https://rss.nytimes.com/services/xml/rss/nyt/World.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://spectrum.ieee.org/feeds/feed.rss": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://techcrunch.com/feed/": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://timesofindia.indiatimes.com/rssfeedstopstories.cms": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.aajtak.in/rssfeeds?id=home": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.business-standard.com/rss/latest.rss": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.gadgets360.com/rss/news": {
-   "fails": 144,
+   "fails": 145,
    "since": "2026-11-14T15:40:54Z"
   },
   "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.indiatoday.in/rss/home": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.indiatv.in/rssnews/topstory-india.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.livemint.com/rss/news": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.technologyreview.com/feed/": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.theguardian.com/world/rss": {
-   "fails": 112,
+   "fails": 113,
    "last_ok": "2026-11-23T09:40:37Z",
    "since": "2026-11-23T21:58:27Z"
   },
   "https://www.thehindu.com/news/international/feeder/default.rss": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.thehindu.com/news/national/feeder/default.rss": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.thehindu.com/sci-tech/feeder/default.rss": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.thehindu.com/sport/feeder/default.rss": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   },
   "https://www.theverge.com/rss/index.xml": {
    "fails": 0,
-   "last_ok": "2026-12-24T19:07:38Z"
+   "last_ok": "2026-12-24T19:55:04Z"
   }
  },
  "initialized": true,
@@ -1305,6 +1390,7 @@
   "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/": "2026-12-22T21:21:18Z",
   "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/": "2026-12-23T16:27:34Z",
   "https://content.knowledgehub.wiley.com/5g-ntn-takes-flight-a-deep-dive-into-nr-ntn-technology-and-testing-aspects/": "2026-12-23T01:38:59Z",
+  "https://economictimes.indiatimes.com/ai/ai-insights/india-inc-finds-human-judgement-precious-as-ai-seeps-in/articleshow/137026257.cms": "2026-12-24T19:55:04Z",
   "https://economictimes.indiatimes.com/industry/auto/auto-news/auto-industry-faces-skilled-labour-shortage-amid-growth/articleshow/136994028.cms": "2026-12-23T19:07:57Z",
   "https://economictimes.indiatimes.com/industry/auto/auto-news/centre-approves-rs-25938-crore-pli-scheme-to-boost-indias-auto-and-auto-component-industry/articleshow/136973044.cms": "2026-12-23T16:27:34Z",
   "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-sajjan-jindal-china-chery-automobile-combat-suv-india-passenger-car-market-chinese-technology-dependence-localisation-plans/articleshow/137003308.cms": "2026-12-24T05:54:42Z",
@@ -1345,6 +1431,7 @@
   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-to-significantly-expand-international-ops-from-mumbai-in-latest-homecoming-move-jrd-tata-cm-fadnavis-n-chandrasekaran/articleshow/137004721.cms": "2026-12-24T11:07:35Z",
   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/delhi-airport-fog-disruption-20-flights-cancelled-over-150-delayed/articleshow/136989949.cms": "2026-12-24T02:07:34Z",
   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/fog-disrupts-flights-at-delhi-igi-airport-as-cold-wave-grips-national-capital-indira-gandhi-international-airport/articleshow/136966261.cms": "2026-12-23T08:37:57Z",
+  "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/govt-plans-to-shorten-pilot-notice-period/articleshow/137026071.cms": "2026-12-24T19:55:04Z",
   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/india-weighs-cutting-airline-pilot-notice-period-to-60-days-after-3-years-of-service/articleshow/137004538.cms": "2026-12-24T07:07:35Z",
   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-air-india-delhi-flight-status-today-fog-in-ncr-delhi-weather-today-advisory-indira-gandhi-international-airport/articleshow/137000117.cms": "2026-12-24T05:07:31Z",
   "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/mumbai-new-york-flights-trump-congratulates-air-india-on-acquiring-boeing-787-9-aircraft/articleshow/136999837.cms": "2026-12-24T01:07:45Z",
@@ -1392,6 +1479,7 @@
   "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-is-building-a-cyber-defense-platform-as-ai-threats-increase-says-n-chandrasekaran-cybersecurity-jlr/articleshow/136999823.cms": "2026-12-24T08:07:55Z",
   "https://economictimes.indiatimes.com/news/defence/afghanistan-kills-60-pakistani-intelligence-personnel-in-airstrike-a-day-after-pakistans-attack/articleshow/137003662.cms": "2026-12-24T07:07:35Z",
   "https://economictimes.indiatimes.com/news/defence/bangladesh-buys-20-chinese-j-10ce-multirole-fighter-jet-a-4-5-gen-rafale-rival-used-by-pakistan-in-clash-against-india-during-operation-sindoor/articleshow/137012020.cms": "2026-12-24T12:07:37Z",
+  "https://economictimes.indiatimes.com/news/defence/bangladesh-inks-20-j10ce-jet-deal-with-china-dhaka-to-spend-more-than-2-3-bn-to-acquire-fighters/articleshow/137025686.cms": "2026-12-24T19:55:04Z",
   "https://economictimes.indiatimes.com/news/defence/indian-army-gets-big-road-connectivity-boost-along-china-border-nearly-90-roads-completed-parliament-panel-recommends-turning-bro-into-psu/articleshow/136970708.cms": "2026-12-23T16:27:34Z",
   "https://economictimes.indiatimes.com/news/defence/pakistani-airstrike-in-afghanistan-kills-12-taliban-government-says/articleshow/136968160.cms": "2026-12-23T08:37:57Z",
   "https://economictimes.indiatimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms": "2026-12-23T20:07:37Z",
@@ -1442,6 +1530,7 @@
   "https://economictimes.indiatimes.com/news/international/world-news/santa-tracker-live-2026-where-is-santa-now-and-why-are-us-and-canadian-militaries-watching-his-journey-on-christmas-eve/articleshow/137013213.cms": "2026-12-24T12:07:37Z",
   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-bangladesh-return-from-india-exile-awami-league-supporters-india-bangladesh-border-gathering-december-26-political-crisis/articleshow/137002711.cms": "2026-12-24T08:07:55Z",
   "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-plans-to-return-to-bangladesh-via-land-route-from-india-on-saturday-despite-death-sentence/articleshow/136991672.cms": "2026-12-24T03:07:39Z",
+  "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasinas-bangladesh-return-fraught-with-danger-rahman-govt-unlikely-to-issue-travel-papers-to-awami-leaders/articleshow/137025462.cms": "2026-12-24T19:55:04Z",
   "https://economictimes.indiatimes.com/news/international/world-news/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran/articleshow/136966162.cms": "2026-12-23T08:37:57Z",
   "https://economictimes.indiatimes.com/news/international/world-news/trump-to-attack-cuba-pentagon-weighs-military-options-as-cuban-military-prepares-for-possible-us-strikes-amid-rising-tensions/articleshow/137021388.cms": "2026-12-24T17:07:39Z",
   "https://economictimes.indiatimes.com/news/international/world-news/us-and-china-agree-to-a-six-month-extension-of-busan-agreement-trump-administration-says/articleshow/137000009.cms": "2026-12-24T05:07:31Z",
@@ -1602,7 +1691,9 @@
   "https://news.abplive.com/news/india/chinakuri-mine-blast-police-stop-tmc-delegation-from-site-ahead-of-rahul-gandhi-visit-1881393": "2026-12-23T16:27:34Z",
   "https://news.abplive.com/news/india/cricketer-mohammed-shami-to-share-stage-with-pm-modi-in-hapur-on-dec-24-1881308": "2026-12-22T21:21:18Z",
   "https://news.abplive.com/news/india/delhi-weather-fog-disrupts-flights-trains-96-flights-cancelled-155-delayed-imd-issues-orange-alert-1881462": "2026-12-24T04:07:42Z",
+  "https://news.abplive.com/news/india/exhibition-on-vajpayee-opens-at-pradhanmantri-sangrahalaya-1881600": "2026-12-24T19:55:04Z",
   "https://news.abplive.com/news/india/gurugram-fire-tower-b-1-declared-safe-for-residents-two-days-after-tragedy-1881451": "2026-12-23T20:07:37Z",
+  "https://news.abplive.com/news/india/j-k-chief-secy-stresses-time-bound-redressal-of-public-grievances-1881601": "2026-12-24T19:55:04Z",
   "https://news.abplive.com/news/india/j-k-congress-chief-calls-for-strengthening-party-s-grassroots-organisational-units-1881452": "2026-12-23T20:07:37Z",
   "https://news.abplive.com/news/india/kamal-haasan-questions-tamil-nadu-exclusion-from-atal-bhujal-yojana-47-5-wells-show-groundwater-crisis-1881377": "2026-12-23T16:27:34Z",
   "https://news.abplive.com/news/india/kashmiri-pandit-groups-announce-4-point-charter-set-december-25-protest-in-jammu-1881423": "2026-12-23T16:27:34Z",
@@ -8044,6 +8135,7 @@
   "https://timesofindia.indiatimes.com/india/parliament-passes-nct-bill-extending-protection-to-unauthorised-structures-in-delhi-till-2030/articleshow/136983844.cms": "2026-12-23T16:27:34Z",
   "https://timesofindia.indiatimes.com/india/parliament-to-adjourn-early-today-to-let-mps-be-part-of-christmas-festivities/articleshow/136993602.cms": "2026-12-23T21:07:49Z",
   "https://timesofindia.indiatimes.com/india/persistent-series-of-heinous-acts-of-aggression-india-condemns-pakistan-airstrikes-on-afghan-territory/articleshow/136987924.cms": "2026-12-23T16:27:34Z",
+  "https://timesofindia.indiatimes.com/india/pm-asks-ministers-to-list-10-key-reforms-achievements-of-their-ministries/articleshow/137026089.cms": "2026-12-24T19:55:04Z",
   "https://timesofindia.indiatimes.com/india/promoting-made-in-india-worldwide-pm-modi-hits-back-at-oppn-over-trump-carpet-row/articleshow/136980968.cms": "2026-12-23T16:27:34Z",
   "https://timesofindia.indiatimes.com/india/proud-to-be-considered-dirty-rahul-hits-back-at-bjp-rss-over-asansol-purification-ritual/articleshow/137005997.cms": "2026-12-24T10:07:55Z",
   "https://timesofindia.indiatimes.com/india/rahul-gandhi-police-face-off-in-asansol-as-convoy-stopped-en-route-to-mine-blast-site-top-developments/articleshow/136972325.cms": "2026-12-23T08:37:57Z",
@@ -8086,6 +8178,7 @@
   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-struggle-to-throw-away-gifts-from-people-they-no-longer-speak-to-may-be-holding-on-to-the-memories-attached-to-them-research-explains-why-letting-go-can-feel-difficult/articleshow/136982225.cms": "2026-12-24T00:07:34Z",
   "https://timesofindia.indiatimes.com/life-style/people/psychology-says-wives-who-prefer-spending-time-alone-after-a-busy-day-may-not-be-unhappy-in-their-marriage-how-mental-fatigue-personal-space-and-emotional-recovery-influence-relationships/articleshow/136941758.cms": "2026-12-22T21:21:18Z",
   "https://timesofindia.indiatimes.com/life-style/people/rajasthan-researcher-lal-bahadur-claims-to-have-turned-mercury-into-gold-after-30-years-of-experiments-with-mnit-jaipurs-laboratory-report-identifying-gold-in-the-resulting-sample/articleshow/136979026.cms": "2026-12-24T02:07:34Z",
+  "https://timesofindia.indiatimes.com/life-style/people/she-started-playing-football-on-an-uneven-village-ground-despite-family-resistance-jharkhands-anushka-kumari-went-on-to-become-one-of-indias-youngest-u-17-goal-scorers/articleshow/136989535.cms": "2026-12-24T19:55:04Z",
   "https://timesofindia.indiatimes.com/life-style/people/sreeleela-wanted-to-become-a-doctor-like-her-mother-but-also-pursued-films-studied-for-exams-between-movie-shoots-how-the-actor-managed-both-ambitions-and-completed-mbbs/articleshow/136950858.cms": "2026-12-23T23:07:55Z",
   "https://timesofindia.indiatimes.com/life-style/people/three-girls-in-odisha-sought-help-when-their-families-planned-marriages-for-them-after-stopping-their-weddings-one-pursued-vocational-training-another-continued-school-and-all-three-campaign-against-child-marriage/articleshow/136971935.cms": "2026-12-24T00:07:34Z",
   "https://timesofindia.indiatimes.com/nri/us-canada-news/11000-indians-put-on-exit-list-as-canada-targets-overstayers/articleshow/136999246.cms": "2026-12-24T01:07:45Z",
@@ -8224,7 +8317,9 @@
   "https://timesofindia.indiatimes.com/world/uk/a-derbyshire-council-fenced-an-81-year-old-woman-off-from-a-path-she-had-used-to-reach-her-garden-gate-for-59-years-a-tribunal-backed-her-right-of-way-and-has-now-ordered-the-council-to-pay-her-32810/articleshow/136937732.cms": "2026-12-24T04:07:42Z",
   "https://timesofindia.indiatimes.com/world/uk/a-kent-tenant-paid-650-a-month-for-a-room-and-faced-pressure-from-his-landlord-to-stop-his-girlfriend-visiting-a-tribunal-found-the-shared-house-lacked-a-licence-and-ordered-the-landlord-to-repay-2900/articleshow/136975367.cms": "2026-12-24T19:07:38Z",
   "https://timesofindia.indiatimes.com/world/uk/a-milton-keynes-man-inherited-nearly-half-of-his-fathers-business-in-2008-lost-his-job-and-saw-his-ownership-cut-to-roughly-a-quarter-a-judge-has-backed-buying-him-out-as-if-his-stake-had-never-been-diluted/articleshow/137017543.cms": "2026-12-24T15:07:35Z",
+  "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms": "2026-12-24T19:55:04Z",
   "https://timesofindia.indiatimes.com/world/uk/an-89-year-old-uk-widow-has-rented-the-same-seaside-flat-for-25-years-her-landlord-sought-to-raise-the-rent-from-1502-to-4464-a-month-and-a-tribunal-has-now-set-it-at-3200-more-than-double-what-she-pays/articleshow/136995422.cms": "2026-12-23T20:07:37Z",
+  "https://timesofindia.indiatimes.com/world/uk/british-collector-bought-a-battered-film-tin-for-just-3-20-on-ebay-inside-was-a-forgotten-world-war-i-film-featuring-charlie-chaplin/articleshow/137014701.cms": "2026-12-24T19:55:04Z",
   "https://timesofindia.indiatimes.com/world/uk/in-1914-princess-marys-royal-appeal-raised-nearly-200000-the-money-was-used-to-send-2-5-million-christmas-gift-boxes-to-british-soldiers-during-world-war-i-containing-everything-from-tobacco-and-cigarettes-to-sweets-and-chocolates/articleshow/137017928.cms": "2026-12-24T19:07:38Z",
   "https://timesofindia.indiatimes.com/world/uk/in-2005-a-uk-man-joined-his-in-laws-pig-farm-and-spent-20-years-building-up-its-haulage-side-in-2025-his-own-son-sacked-him-in-a-row-over-a-lorry-and-a-tribunal-has-now-awarded-the-father-more-than-18000/articleshow/136995548.cms": "2026-12-24T02:07:34Z",
   "https://timesofindia.indiatimes.com/world/uk/indian-origin-scientists-warn-uk-immigration-changes-could-hurt-countrys-research-ecosystem/articleshow/136958747.cms": "2026-12-22T21:21:18Z",
@@ -8286,6 +8381,7 @@
   "https://timesofindia.indiatimes.com/world/us/i-will-destroy-you-cia-chief-john-ratcliffe-clashes-with-trump-housing-official-in-heated-mar-a-lago-exchange/articleshow/137022585.cms": "2026-12-24T17:07:39Z",
   "https://timesofindia.indiatimes.com/world/us/john-f-kennedy-refused-to-replace-this-battered-herms-briefcase-despite-its-broken-handle-and-worn-seams-the-crocodile-skin-bag-even-followed-him-to-his-final-trip-to-dallas-it-is-now-expected-to-sell-for-over-2-million/articleshow/136968769.cms": "2026-12-23T20:07:37Z",
   "https://timesofindia.indiatimes.com/world/us/measles-outbreak-over-70-quarantined-in-switzerland-as-us-reports-thousands-of-cases/articleshow/136967556.cms": "2026-12-23T08:37:57Z",
+  "https://timesofindia.indiatimes.com/world/us/more-than-2000-former-students-of-the-university-of-southern-california-claimed-they-were-misled-about-the-ranking-of-their-online-education-degrees-a-jury-has-now-awarded-them-24-6-million-in-damages/articleshow/136974621.cms": "2026-12-24T19:55:04Z",
   "https://timesofindia.indiatimes.com/world/us/nvidia-chips-found-in-iranian-drones-used-in-attacks-on-us-forces-report/articleshow/137006822.cms": "2026-12-24T08:07:55Z",
   "https://timesofindia.indiatimes.com/world/us/ohio-condo-owners-secured-a-300000-settlement-for-their-association-but-their-lawyers-held-back-9855-for-expenses-they-were-then-hit-with-40338-in-legal-fees-a-charge-the-states-top-court-has-now-erased/articleshow/136989419.cms": "2026-12-23T18:07:30Z",
   "https://timesofindia.indiatimes.com/world/us/ohio-residents-opposed-a-2768-acre-solar-project-questioning-the-weight-given-to-local-officials-and-the-plan-for-emergency-services-the-state-supreme-court-has-upheld-approval-of-the-development/articleshow/137019833.cms": "2026-12-24T17:07:39Z",
@@ -8821,6 +8917,7 @@
   "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss": "2026-12-24T08:07:55Z",
   "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss": "2026-12-24T03:07:39Z",
   "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss": "2026-12-24T09:07:38Z",
+  "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss": "2026-12-24T19:55:04Z",
   "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss": "2026-12-24T18:07:36Z",
   "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss": "2026-12-24T19:07:38Z",
   "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss": "2026-12-24T13:07:37Z",
@@ -8845,6 +8942,7 @@
   "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss": "2026-12-24T13:07:37Z",
   "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss": "2026-12-24T15:07:35Z",
   "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss": "2026-12-24T17:07:39Z",
+  "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss": "2026-12-24T19:55:04Z",
   "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss": "2026-12-24T02:07:34Z",
   "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss": "2026-12-24T09:07:38Z",
   "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss": "2026-12-24T18:07:36Z",
@@ -9038,6 +9136,7 @@
   "https://www.business-standard.com/economy/news/india-s-urban-poverty-declines-from-39-7-in-2011-to-8-6-in-2023-govt-126122400976_1.html": "2026-12-24T15:07:35Z",
   "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html": "2026-12-24T14:07:37Z",
   "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html": "2026-12-24T16:07:38Z",
+  "https://www.business-standard.com/economy/news/large-real-estate-projects-may-soon-transform-kolkata-s-city-skyline-126122500021_1.html": "2026-12-24T19:55:04Z",
   "https://www.business-standard.com/economy/news/niti-aayog-proposes-scientific-entrepreneurship-policy-to-boost-research-126122301281_1.html": "2026-12-23T16:27:34Z",
   "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html": "2026-12-24T16:07:38Z",
   "https://www.business-standard.com/economy/news/odisha-clears-37-projects-worth-84-614-crore-bets-big-on-emerging-sectors-126122201577_1.html": "2026-12-22T21:21:18Z",
@@ -9326,6 +9425,7 @@
   "https://www.business-standard.com/technology/tech-news/in-2026-ai-went-from-doing-chores-to-draining-wallets-then-threw-a-wedding-126122400148_1.html": "2026-12-24T07:07:35Z",
   "https://www.business-standard.com/technology/tech-news/india-s-tech-funding-stays-flat-at-11-9-bn-in-2026-deal-count-falls-38-126122301244_1.html": "2026-12-23T16:27:34Z",
   "https://www.business-standard.com/technology/tech-news/international-patent-applications-filed-in-india-decline-14-in-fy26-126122300990_1.html": "2026-12-23T16:27:34Z",
+  "https://www.business-standard.com/technology/tech-news/meine-electric-gets-25-crore-under-centre-s-rdi-scheme-for-batteries-126122401289_1.html": "2026-12-24T19:55:04Z",
   "https://www.business-standard.com/technology/tech-news/openai-resumes-use-of-experimental-ai-model-under-stronger-controls-126122400136_1.html": "2026-12-24T04:07:42Z",
   "https://www.business-standard.com/technology/tech-news/sarvam-ai-loss-widens-to-366-cr-in-fy26-gpu-infra-spend-at-340-cr-126122400655_1.html": "2026-12-24T11:07:35Z",
   "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html": "2026-12-24T19:07:38Z",
@@ -9822,6 +9922,7 @@
   "https://www.indiatoday.in/india/story/a-hero-who-flies-high-pm-modi-meets-captain-smit-machchhar-praises-his-courage-3067670-2026-12-23?utm_source=rss": "2026-12-23T16:27:34Z",
   "https://www.indiatoday.in/india/story/alwar-shooting-usdt-transaction-fraud-hisar-police-action-3068517-2026-12-24?utm_source=rss": "2026-12-24T19:07:38Z",
   "https://www.indiatoday.in/india/story/amit-shah-attacks-rahul-gandhi-traitor-remarks-delimitation-bill-pakistan-3068452-2026-12-24?utm_source=rss": "2026-12-24T17:07:39Z",
+  "https://www.indiatoday.in/india/story/army-jk-police-recover-3-grenades-ak-magazine-from-suspected-hideout-in-poonch-3068531-2026-12-25?utm_source=rss": "2026-12-24T19:55:04Z",
   "https://www.indiatoday.in/india/story/ashwini-vaishnaw-big-tech-indian-it-laws-online-safety-framework-3068496-2026-12-24?utm_source=rss": "2026-12-24T18:07:36Z",
   "https://www.indiatoday.in/india/story/balen-shah-narendra-modi-nepal-india-agreements-cricket-3068383-2026-12-24?utm_source=rss": "2026-12-24T15:07:35Z",
   "https://www.indiatoday.in/india/story/bangladesh-china-fighter-jets-j10-operation-sindoor-pakistan-india-concerns-3068266-2026-12-24?utm_source=rss": "2026-12-24T13:07:37Z",
@@ -10040,6 +10141,7 @@
   "https://www.indiatoday.in/world/story/iran-war-oversight-hearings-jack-reed-summons-pete-hegseth-3067091-2026-12-23?utm_source=rss": "2026-12-23T01:38:59Z",
   "https://www.indiatoday.in/world/story/israel-protests-shin-bet-warns-iran-using-israeli-protests-to-secretly-incite-violence-3068433-2026-12-24?utm_source=rss": "2026-12-24T16:07:38Z",
   "https://www.indiatoday.in/world/story/jensen-huang-confronts-fallout-from-nvidia-scandal-and-capitol-hill-grilling-says-he-is-100-percent-back-3067065-2026-12-23?utm_source=rss": "2026-12-22T21:21:18Z",
+  "https://www.indiatoday.in/world/story/megaspeed-singapore-charges-cloud-firm-faces-criminal-proceeds-case-amid-nvidia-chip-probe-3068532-2026-12-25?utm_source=rss": "2026-12-24T19:55:04Z",
   "https://www.indiatoday.in/world/story/no-immediate-military-action-against-iran-trump-says-after-meeting-israels-eisenkot-3067093-2026-12-23?utm_source=rss": "2026-12-23T01:38:59Z",
   "https://www.indiatoday.in/world/story/ousted-bangladesh-pm-sheikh-hasina-to-return-home-by-land-on-saturday-political-aide-claims-afp-3067748-2026-12-23?utm_source=rss": "2026-12-23T18:07:30Z",
   "https://www.indiatoday.in/world/story/pakistan-afghanistan-war-ceasefire-talks-islamabad-admits-foreign-country-involvement-drone-tpp-ceasefire-2809466-2025-10-28?utm_source=rss": "2026-12-23T20:07:37Z",
@@ -10053,6 +10155,7 @@
   "https://www.indiatoday.in/world/story/trump-cheers-air-india-boeing-buy-as-mumbai-new-york-services-get-upgrade-3068292-2026-12-24?utm_source=rss": "2026-12-24T13:07:37Z",
   "https://www.indiatoday.in/world/story/trump-red-cross-headquarters-deal-white-house-expansion-democrats-3067090-2026-12-23?utm_source=rss": "2026-12-23T01:38:59Z",
   "https://www.indiatoday.in/world/story/us-china-trade-truce-extended-until-july-2027-amid-chip-tensions-3067846-2026-12-24?utm_source=rss": "2026-12-24T01:07:45Z",
+  "https://www.indiatoday.in/world/us-news/story/donald-trump-withholds-jd-vance-endorsement-for-2028-amid-maga-succession-divide-3068530-2026-12-25?utm_source=rss": "2026-12-24T19:55:04Z",
   "https://www.indiatoday.in/world/us-news/story/harvard-funding-cut-trump-redirects-us-research-grants-50-universities-3066997-2026-12-22?utm_source=rss": "2026-12-22T21:21:18Z",
   "https://www.indiatoday.in/world/us-news/story/spacex-lawsuit-technician-elijah-dale-barclay-arthritis-work-hours-3068003-2026-12-24?utm_source=rss": "2026-12-24T09:07:38Z",
   "https://www.indiatoday.in/world/us-news/story/trump-targets-us-firms-moving-white-collar-jobs-overseas-india-gcc-reasons-to-worry-3068512-2026-12-24?utm_source=rss": "2026-12-24T18:07:36Z",
@@ -10129,6 +10232,7 @@
   "https://www.indiatv.in/india/politics/what-did-cm-devendra-fadnavis-say-regarding-the-possibility-of-sharad-pawar-party-joining-the-nda-he-also-took-a-dig-at-the-congress-2026-12-20-1260708": "2026-12-22T21:21:18Z",
   "https://www.indiatv.in/india/politics/yusuf-pathan-2-crore-defamation-case-against-mahua-moitra-in-delhi-high-court-2026-12-22-1261038": "2026-12-24T17:07:39Z",
   "https://www.indiatv.in/india/politics/yusuf-pathan-defamation-case-against-mahua-moitra-delhi-high-court-suggests-resolution-through-mediation-2026-12-23-1261174": "2026-12-23T16:27:34Z",
+  "https://www.livemint.com/news/carnival-in-brazil-faces-mpox-threat-amid-gaps-in-vaccine-access-11798140378971.html": "2026-12-24T19:55:04Z",
   "https://www.livemint.com/news/dense-fog-to-persist-across-north-india-imd-warning-severe-cold-day-conditions-11798019674145.html": "2026-12-23T16:27:34Z",
   "https://www.livemint.com/news/dissatisfied-over-ai-filtering-meity-summons-meta-to-explain-algo-11797949334085.html": "2026-12-22T21:21:18Z",
   "https://www.livemint.com/news/finland-shoots-down-suspect-drone-or-missile-in-its-airspace-11798059622218.html": "2026-12-23T21:07:49Z",
@@ -10287,10 +10391,13 @@
   "https://www.ndtv.com/feature/openai-shares-first-photos-from-ai-agents-virtual-wedding-avatars-exchange-vows-and-dance-12509307#publisher=newsstand": "2026-12-24T16:07:38Z",
   "https://www.ndtv.com/feature/ten-years-after-school-fire-firefighter-reunites-with-tortoise-he-saved-12502437#publisher=newsstand": "2026-12-23T08:37:57Z",
   "https://www.ndtv.com/gurgaon-news/2-students-arrested-after-firing-during-clash-at-gurugram-university-12506392#publisher=newsstand": "2026-12-24T01:07:45Z",
+  "https://www.ndtv.com/gurgaon-news/gurugram-girl-15-raped-by-mothers-live-in-partner-accused-arrested-12510404#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/guwahati-news/assam-man-asks-chief-minister-himanta-sarma-for-iphone-gets-one-nearly-3-months-later-12502797#publisher=newsstand": "2026-12-23T08:37:57Z",
+  "https://www.ndtv.com/guwahati-news/no-crackdown-on-farmers-over-fertiliser-use-says-assam-cm-12510403#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/india-news/11-flights-cancelled-140-delayed-due-to-dense-fog-at-delhi-airport-12505180#publisher=newsstand": "2026-12-23T16:27:34Z",
   "https://www.ndtv.com/india-news/2-days-after-engagement-woman-found-dead-at-home-in-telanganas-mancherial-bandari-madhuri-suicide-12504020#publisher=newsstand": "2026-12-23T16:27:34Z",
   "https://www.ndtv.com/india-news/2-manipur-mlas-including-beauty-pageant-finalist-join-bjp-ahead-of-polls-12505516#publisher=newsstand": "2026-12-23T18:07:30Z",
+  "https://www.ndtv.com/india-news/21-days-into-marriage-up-woman-found-hanging-at-in-laws-home-12510425#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/india-news/27-years-on-5th-sikh-takht-finally-gets-a-place-in-delhis-gurdwara-rules-12501313#publisher=newsstand": "2026-12-22T21:21:18Z",
   "https://www.ndtv.com/india-news/3-escape-from-haryana-jind-jail-fog-helped-morning-head-count-raises-alarm-12503291#publisher=newsstand": "2026-12-23T16:27:34Z",
   "https://www.ndtv.com/india-news/331-sanitation-workers-died-cleaning-sewer-septic-tank-in-5-years-centre-12506096#publisher=newsstand": "2026-12-23T20:07:37Z",
@@ -10347,6 +10454,7 @@
   "https://www.ndtv.com/india-news/fake-puma-footwear-unit-busted-in-delhi-goods-worth-rs-18-lakh-seized-12503437#publisher=newsstand": "2026-12-23T16:27:34Z",
   "https://www.ndtv.com/india-news/families-of-6-asansol-mine-blast-victims-accept-bodies-after-job-assurance-12500669#publisher=newsstand": "2026-12-22T21:21:18Z",
   "https://www.ndtv.com/india-news/fewer-classrooms-more-toilets-higher-costs-delhis-white-paper-on-aaps-school-model-12505977#publisher=newsstand": "2026-12-23T18:15:48Z",
+  "https://www.ndtv.com/india-news/foggy-christmas-day-for-delhi-weather-body-issues-yellow-alert-12510412#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/india-news/four-mumbai-youth-congress-workers-arrested-after-protest-at-anupam-khers-office-12510214#publisher=newsstand": "2026-12-24T18:07:36Z",
   "https://www.ndtv.com/india-news/from-drone-smuggling-on-border-to-drug-mafias-in-villages-aap-governments-all-out-offensive-in-punjab-12506062#publisher=newsstand": "2026-12-23T20:07:37Z",
   "https://www.ndtv.com/india-news/gaddar-e-azam-on-rahul-gandhi-cue-youth-congress-goes-all-out-against-traitor-opposition-leaders-12509894#publisher=newsstand": "2026-12-24T17:07:39Z",
@@ -10377,6 +10485,7 @@
   "https://www.ndtv.com/india-news/j-k-police-attach-property-of-terrorist-behind-beheading-of-2-indian-soldiers-12509735#publisher=newsstand": "2026-12-24T18:07:36Z",
   "https://www.ndtv.com/india-news/karnataka-to-set-up-3-new-elephant-reserves-to-tackle-human-elephant-conflict-12501623#publisher=newsstand": "2026-12-23T01:38:59Z",
   "https://www.ndtv.com/india-news/kolkata-carnival-over-before-christmas-organisers-cite-asansol-tragedy-12505841#publisher=newsstand": "2026-12-23T18:15:48Z",
+  "https://www.ndtv.com/india-news/ktrs-wife-named-in-human-egg-donation-racket-court-scraps-her-petition-12510401#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/india-news/kuldeep-singh-sengar-gets-custody-parole-till-january-4-in-unnao-rape-case-12504015#publisher=newsstand": "2026-12-23T16:27:34Z",
   "https://www.ndtv.com/india-news/ladakh-police-seeks-tax-probe-into-sonam-wangchuk-linked-firms-donations-12501291#publisher=newsstand": "2026-12-22T21:21:18Z",
   "https://www.ndtv.com/india-news/lok-sabha-passes-3-gst-bills-scraps-tax-officers-arrest-powers-12508399#publisher=newsstand": "2026-12-24T16:07:38Z",
@@ -10547,6 +10656,7 @@
   "https://www.ndtv.com/world-news/mexican-author-arrested-after-his-vampire-horror-novel-allegedly-inspires-womans-murder-12509066#publisher=newsstand": "2026-12-24T13:41:23Z",
   "https://www.ndtv.com/world-news/nasa-chief-says-space-is-no-longer-a-peaceful-domain-here-s-why-12504417#publisher=newsstand": "2026-12-23T16:27:34Z",
   "https://www.ndtv.com/world-news/nearly-1-in-3-sikhs-1-in-4-hindus-in-canada-face-discrimination-official-data-12506492#publisher=newsstand": "2026-12-24T03:07:39Z",
+  "https://www.ndtv.com/world-news/nightmare-of-adult-children-indian-man-scams-elderly-woman-from-inside-us-jail-12510394#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/world-news/nine-killed-in-suspected-mass-shooting-near-south-africas-johannesburg-12506021#publisher=newsstand": "2026-12-23T20:07:37Z",
   "https://www.ndtv.com/world-news/no-camels-no-travel-chinas-mystery-mers-outbreak-kills-1-leaves-experts-puzzled-12506683#publisher=newsstand": "2026-12-24T04:07:42Z",
   "https://www.ndtv.com/world-news/north-korea-threatens-to-target-japan-over-military-buildup-12501524#publisher=newsstand": "2026-12-23T01:38:59Z",
@@ -10576,6 +10686,7 @@
   "https://www.ndtv.com/world-news/thousands-of-journalists-personal-data-stolen-in-cyberattack-in-france-12501378#publisher=newsstand": "2026-12-22T21:21:18Z",
   "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand": "2026-12-23T23:07:55Z",
   "https://www.ndtv.com/world-news/trump-keeps-veto-option-open-over-us-congress-ai-chips-restrictions-12501688#publisher=newsstand": "2026-12-23T08:37:57Z",
+  "https://www.ndtv.com/world-news/trump-says-hell-decide-on-cuba-military-action-in-next-couple-of-weeks-12510436#publisher=newsstand": "2026-12-24T19:55:04Z",
   "https://www.ndtv.com/world-news/ukraine-russia-christmas-truce-begins-donald-trump-expects-both-sides-to-fully-honour-it-12506414#publisher=newsstand": "2026-12-24T01:07:45Z",
   "https://www.ndtv.com/world-news/ukraine-used-starlink-for-drone-warfare-spacex-on-starshield-speed-curbs-12506404#publisher=newsstand": "2026-12-24T03:07:39Z",
   "https://www.ndtv.com/world-news/us-energy-council-chief-jarrod-agen-is-trumps-new-communications-director-12501358#publisher=newsstand": "2026-12-23T16:27:34Z",
@@ -10707,6 +10818,7 @@
   "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-grants-time-to-satyendar-jain-to-respond-to-plea-challenging-his-bail-in-corruption-case/article71845057.ece": "2026-12-23T08:37:57Z",
   "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece": "2026-12-24T19:07:38Z",
   "https://www.thehindu.com/news/cities/Delhi/dense-fog-in-new-delhi-imd-orange-alert-flight-operation-disrupted/article71851352.ece": "2026-12-24T03:07:39Z",
+  "https://www.thehindu.com/news/cities/Delhi/i-am-here-despite-the-collegium-system-delhi-high-court-justice-kathpalia/article71853397.ece": "2026-12-24T19:55:04Z",
   "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece": "2026-12-23T08:37:57Z",
   "https://www.thehindu.com/news/cities/Delhi/parliament-passes-bill-to-extend-protection-to-unauthorised-colonies-in-delhi/article71849281.ece": "2026-12-23T16:27:34Z",
   "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece": "2026-12-22T21:21:18Z",
@@ -10940,6 +11052,7 @@
   "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece": "2026-12-24T09:07:38Z",
   "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-dares-hd-kumaraswamy-to-announce-the-assembly-seat-he-will-contest-from-in-2028/article71853848.ece": "2026-12-24T16:07:38Z",
   "https://www.thehindu.com/news/national/karnataka/karnataka-examinations-authority-will-conduct-cet-2027-on-april-16-and-17/article71853227.ece": "2026-12-24T16:07:38Z",
+  "https://www.thehindu.com/news/national/karnataka/karnataka-in-2026-a-year-in-focus/article71853133.ece": "2026-12-24T19:55:04Z",
   "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece": "2026-12-22T21:21:18Z",
   "https://www.thehindu.com/news/national/karnataka/karnataka-minister-zameer-ahmed-khan-says-he-aspires-to-be-cm-one-day/article71852575.ece": "2026-12-24T12:07:37Z",
   "https://www.thehindu.com/news/national/karnataka/karnataka-portion-of-500-year-old-heritage-structure-collapses-at-hampis-virupaksha-temple/article71853083.ece": "2026-12-24T15:07:35Z",
@@ -11216,7 +11329,11 @@
   "https://www.thehindu.com/news/notable-personalities-who-died-in-2026-year-in-review/article71823195.ece": "2026-12-23T08:37:57Z",
   "https://www.thehindu.com/news/protesting-for-education-economy-and-elections-the-agitations-that-shaped-2026/article71830982.ece": "2026-12-24T04:07:42Z",
   "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71851840.ece": "2026-12-24T10:07:55Z",
+  "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece": "2026-12-24T19:55:04Z",
+  "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece": "2026-12-24T19:55:04Z",
+  "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece": "2026-12-24T19:55:04Z",
   "https://www.thehindu.com/opinion/op-ed/a-case-forshifting-agricultureto-the-concurrent-list/article71842589.ece": "2026-12-24T03:07:39Z",
+  "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece": "2026-12-24T19:55:04Z",
   "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece": "2026-12-23T01:38:59Z",
   "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece": "2026-12-23T08:37:57Z",
   "https://www.thehindu.com/sci-tech/energy-and-environment/gauhati-high-court-seeks-assams-response-on-wildlife-justice-pangolin-conservation/article71848207.ece": "2026-12-23T16:27:34Z",
